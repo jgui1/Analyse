@@ -1,3 +1,9 @@
+# requirements.txt
 streamlit
 pandas
 openpyxl
+xlsxwriter
+plotly
+kaleido
+Pillow      # Pour la manipulation d'images (PIL)
+img2pdf     # Pour assembler les images en PDF
